@@ -1,0 +1,7 @@
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\bin\Release\LoggerConnection.exe.config
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\bin\Release\LoggerConnection.exe
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\bin\Release\LoggerConnection.pdb
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\obj\Release\LoggerConnection.exe
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\obj\Release\LoggerConnection.pdb
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\obj\Release\LoggerConnection.csproj.AssemblyReference.cache
+C:\Users\wint1\source\repos\LoggerConnection\LoggerConnection\obj\Release\LoggerConnection.csproj.CoreCompileInputs.cache
